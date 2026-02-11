@@ -1,0 +1,16 @@
+name: conduwuit
+version: git
+summary: A very cool, fast, and feature-ful Rust Matrix server
+description: |
+  A high-performance, efficient, low-cost, and featureful Matrix homeserver that's easy to set up and just works with minimal configuration needed.
+base: core24
+confinement: devmode
+
+parts:
+  conduwuit:
+    plugin: rust
+    source: .
+
+apps:
+  conduwuit:
+    command: bin/conduwuit
